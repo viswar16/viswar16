@@ -9,8 +9,6 @@
   
   <img height="150em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=viswar16&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"/>
   <img height="150em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=viswar16&layout=compact&langs_count=8&theme=algolia"/>
-  <img height="150em" src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=viswar16&theme=default"/>
-  <img height="150em" src="http://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=viswar16&theme=default&utcOffset=-5"/>
   
   </a>
 </p>
